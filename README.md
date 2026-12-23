@@ -2,8 +2,6 @@
 Investigation of sales of specific medicines over months and years.
 # Pharma Care Sales & Inventory Analysis
 
-# Pharma Care Sales & Inventory Analysis
-
 **An End-to-End Data Analytics Project Using SQL, Power BI & Business Intelligence**
 
 ## Project Overview
